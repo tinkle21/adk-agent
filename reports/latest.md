@@ -1,4 +1,4 @@
-# Investment property scan - 2026-11-27 03:27 UTC
+# Investment property scan - 2026-11-29 01:49 UTC
 
 Criteria: asking price within ±5% of the property.com.au estimate, estimate confidence high, and estimated rent at least 100% of the repayment on a 80% loan at 6.10% over 30 years.
 
